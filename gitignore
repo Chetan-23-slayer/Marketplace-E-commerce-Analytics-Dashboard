@@ -1,0 +1,24 @@
+# Power BI lock/temp files
+~$*.pbix
+*.pbix.lock
+
+# Power BI Desktop cache
+*.pbix.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Sensitive/local config
+*.env
+credentials.json
+config.local.*
+
+# Large temp exports
+*.tmp
+*.log
